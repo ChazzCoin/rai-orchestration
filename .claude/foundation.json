@@ -1,0 +1,9 @@
+{
+  "kit": {
+    "repo": "https://github.com/ChazzCoin/claude-orchestrator",
+    "branch": "main"
+  },
+  "pinned_sha": "bbfb9213d1bbc47470018aa6dd56755887807d18",
+  "last_synced": "2026-05-08",
+  "overrides": []
+}

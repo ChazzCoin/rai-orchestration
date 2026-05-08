@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code local
+.claude/settings.local.json
+.claude/worktrees/
+
+# Generated state (regenerated on demand)
+state/sync-status.md
+state/audit-progress.md
+state/brief-cache.md
