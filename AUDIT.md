@@ -31,8 +31,14 @@ file changes; this is the human-readable layer above it.
 
 ---
 
-## YYYY-MM-DD
+## 2026-05-08
 
-_(newest entries on top within each date section)_
-
-_(populate as actions ship)_
+🚀 Kit-install PRs merged: web [#5](https://github.com/rAI-Software/realtimefrontend/pull/5) (commit `1a08a30`) and ios [#1](https://github.com/rAI-Software/rai-mobile-ios/pull/1) (commit `7e2a44d`). Both `main` branches now have claude-kit at SHA `620ad508`. All four sub-repos (api, web, ios, devops) are now kit-enabled at the same kit pin.
+🔧 iOS branch cleanup: streaming feature work (3 commits) on `claude/zen-napier-c4acc1` plus 2 WIP files (WireModels.swift public formatter + project.pbxproj build-phase exceptions) merged into main via fast-forward. Added standard iOS `.gitignore`; untracked `.DS_Store` + `xcuserstate` that were previously committed.
+📦 iOS claude-kit install: chore branch `chore/integrate-claude-kit` off updated main, kit at SHA `620ad508` (cohort consistent). PR [#1](https://github.com/rAI-Software/rai-mobile-ios/pull/1) open. CLAUDE.md declares Platform: ios; rest stays placeholder.
+⚠️ iOS `origin/AR1` orphan branch (1 commit "OR structure" 2026-04-20) filed in [open-questions.md](open-questions.md).
+🤝 Registered sub-repos: `api` (rai-api, kit-enabled), `web` (realtimefrontend, kit pending PR), `ios` (Raico-Mobile, kit pending PR), `devops` (dockerizer, kit-enabled).
+🔧 Web branch audit + cleanup: `main` was 10 months stale; fast-forwarded to `origin/AR03-27-26` (44 commits — Andrew's active dev branch). Push surfaced repo-move from `romeoai2024/realtimefrontend` to `rAI-Software/realtimefrontend`; updated local remote.
+📦 Web claude-kit install: chore branch `chore/integrate-claude-kit` opened off the freshly-ff'd main, kit installed at SHA `620ad508` (matches api/devops cohort). PR [#5](https://github.com/rAI-Software/realtimefrontend/pull/5) open for review/merge.
+⚠️ Web production divergence + chazz orphan + `.DS_Store` tracked + python-platform-declaration filed in [open-questions.md](open-questions.md). Resolution deferred — needs Andrew's input or follow-up cleanup PRs.
+🤝 Bootstrapped rAI orchestrator instance from claude-orchestrator kit at SHA `bbfb9213d1bb`.

@@ -57,7 +57,53 @@ exists with `kit.repo` containing `claude-kit`. `false` if it doesn't.
 
 ## Sub-repos
 
-_(populate via /register or by hand)_
+## api
+- **Role:** api
+- **Local path:** /Users/chazzromeo/rAI/rai-api
+- **Git remote:** git@github.com:rAI-Software/rai-api.git
+- **Default branch:** main
+- **Kit-enabled:** true
+- **Registered:** 2026-05-08
+- **Last synced HEAD:** never
+- **Last synced at:** never
+- **State file:** [state/sub-repos/api.md](state/sub-repos/api.md)
+- **Notes:**
+
+## web
+- **Role:** web
+- **Local path:** /Users/chazzromeo/rAI/realtimefrontend
+- **Git remote:** git@github.com:rAI-Software/realtimefrontend.git
+- **Default branch:** main
+- **Kit-enabled:** true (kit `620ad508`, installed via PR [#5](https://github.com/rAI-Software/realtimefrontend/pull/5) merged 2026-05-08)
+- **Registered:** 2026-05-08
+- **Last synced HEAD:** never (run `/sync-check`)
+- **Last synced at:** never
+- **State file:** [state/sub-repos/web.md](state/sub-repos/web.md)
+- **Notes:** Repo moved from `romeoai2024/realtimefrontend` to `rAI-Software/realtimefrontend` 2026-05-08.
+
+## ios
+- **Role:** ios
+- **Local path:** /Users/chazzromeo/ChazzCoin/Raico-Mobile
+- **Git remote:** git@github.com:rAI-Software/rai-mobile-ios.git
+- **Default branch:** main
+- **Kit-enabled:** true (kit `620ad508`, installed via PR [#1](https://github.com/rAI-Software/rai-mobile-ios/pull/1) merged 2026-05-08)
+- **Registered:** 2026-05-08
+- **Last synced HEAD:** never (run `/sync-check`)
+- **Last synced at:** never
+- **State file:** [state/sub-repos/ios.md](state/sub-repos/ios.md)
+- **Notes:** Streaming feature work merged to main 2026-05-08 (4 commits). `.gitignore` added; `.DS_Store` + `xcuserstate` previously-tracked, now untracked.
+
+## devops
+- **Role:** devops
+- **Local path:** /Users/chazzromeo/rAI/dockerizer
+- **Git remote:** git@github.com:romeoai2024/dockerizer.git
+- **Default branch:** main
+- **Kit-enabled:** true
+- **Registered:** 2026-05-08
+- **Last synced HEAD:** never
+- **Last synced at:** never
+- **State file:** [state/sub-repos/devops.md](state/sub-repos/devops.md)
+- **Notes:**
 
 <!--
 ## api
