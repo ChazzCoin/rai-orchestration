@@ -33,6 +33,7 @@ file changes; this is the human-readable layer above it.
 
 ## 2026-05-08
 
+📜 ADR filed: [orchestrator-multi-machine-remote-first](decisions/2026-05-08-orchestrator-multi-machine-remote-first.md) — orchestrator migrates to remote-first state queries + machine-agnostic manifest + business-org ownership. Drives multi-phase implementation plan (instance work → kit upstream PR → repo transfer to `rAI-Software`).
 🚀 Kit-install PRs merged: web [#5](https://github.com/rAI-Software/realtimefrontend/pull/5) (commit `1a08a30`) and ios [#1](https://github.com/rAI-Software/rai-mobile-ios/pull/1) (commit `7e2a44d`). Both `main` branches now have claude-kit at SHA `620ad508`. All four sub-repos (api, web, ios, devops) are now kit-enabled at the same kit pin.
 🔧 iOS branch cleanup: streaming feature work (3 commits) on `claude/zen-napier-c4acc1` plus 2 WIP files (WireModels.swift public formatter + project.pbxproj build-phase exceptions) merged into main via fast-forward. Added standard iOS `.gitignore`; untracked `.DS_Store` + `xcuserstate` that were previously committed.
 📦 iOS claude-kit install: chore branch `chore/integrate-claude-kit` off updated main, kit at SHA `620ad508` (cohort consistent). PR [#1](https://github.com/rAI-Software/rai-mobile-ios/pull/1) open. CLAUDE.md declares Platform: ios; rest stays placeholder.
